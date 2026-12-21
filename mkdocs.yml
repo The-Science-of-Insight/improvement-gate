@@ -1,0 +1,12 @@
+site_name: accept-gate
+site_description: "In simulation, valid accept gates limited noise but missed most small gains"
+site_url: https://the-science-of-insight.github.io/accept-gate/
+repo_url: https://github.com/The-Science-of-Insight/accept-gate
+repo_name: The-Science-of-Insight/accept-gate
+theme:
+  name: material
+  features: [content.code.copy]
+markdown_extensions: [admonition, tables, pymdownx.superfences, {toc: {permalink: true}}]
+nav:
+  - Home: index.md
+  - How it was made: method.md
