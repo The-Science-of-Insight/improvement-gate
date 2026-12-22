@@ -12,8 +12,8 @@ accept_gate is a Python tool: given an agent's and a candidate's scores on the s
 In its case study, and in the docstring below, this tool is called `accept_gate`. Import it as `improvement_gate`.
 
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Agent systems case study (2026-12-15): [overview](https://insight.agenticstandardmodel.ai/agents/2026-12-15/case/) · [paper](https://insight.agenticstandardmodel.ai/agents/2026-12-15/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/agents/2026-12-15/software/) · [research log](https://insight.agenticstandardmodel.ai/agents/2026-12-15/log/).
+Agent systems case study (2026-12-15): [overview](https://insight.agenticstandardmodel.ai/agents/2026-12-15/case/) · [paper](https://insight.agenticstandardmodel.ai/agents/2026-12-15/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/agents/2026-12-15/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/agents/2026-12-15/case/graph/).
 
 ## Install
 
