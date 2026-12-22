@@ -1,6 +1,8 @@
 {
- "repo": "accept-gate",
- "dist": "soi-accept-gate",
+ "repo": "improvement-gate",
+ "dist": "soi-improvement-gate",
+ "module": "improvement_gate",
+ "old_repo": "accept-gate",
  "tool": "accept_gate",
  "version": "0.1.0",
  "domain": "agents",

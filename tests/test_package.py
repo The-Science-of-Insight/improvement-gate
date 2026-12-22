@@ -2,23 +2,23 @@
 import subprocess
 import sys
 
-import accept_gate
+import improvement_gate
 
 
 def test_imports_from_installed_package():
-    assert "site-packages" in accept_gate.__file__ or "dist-packages" in accept_gate.__file__ or "src" in accept_gate.__file__
+    assert "site-packages" in improvement_gate.__file__ or "dist-packages" in improvement_gate.__file__ or "src" in improvement_gate.__file__
 
 
 def test_docstring_says_when_to_trust_it():
-    doc = (accept_gate.__doc__ or "").lower()
+    doc = (improvement_gate.__doc__ or "").lower()
     assert len(doc) > 400 and ("trust" in doc or "when not" in doc)
 
 
 def test_version():
-    assert getattr(accept_gate, "__version__", "0.1.0") == "0.1.0"
+    assert getattr(improvement_gate, "__version__", "0.1.0") == "0.1.0"
 
 
 def test_command_line_help():
-    r = subprocess.run([sys.executable, "-m", "accept_gate", "--help"], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "-m", "improvement_gate", "--help"], capture_output=True, text=True)
     out = (r.stdout + r.stderr).lower()
     assert "usage" in out or "accept_gate" in out

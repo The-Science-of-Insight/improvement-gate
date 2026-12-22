@@ -11,7 +11,7 @@ import unittest
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-import accept_gate as ag  # noqa: E402
+import improvement_gate as ag  # noqa: E402
 iv = load_study()  # noqa: E402
 
 RESULTS = json.load(open(os.path.join(HERE, "results.json")))["results"]

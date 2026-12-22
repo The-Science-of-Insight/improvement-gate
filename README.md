@@ -1,13 +1,15 @@
-# accept-gate
+# improvement-gate
 
-[![CI](https://github.com/The-Science-of-Insight/accept-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/accept-gate/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-accept-gate.svg)](https://pypi.org/project/soi-accept-gate/)
+[![CI](https://github.com/The-Science-of-Insight/improvement-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/improvement-gate/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-improvement-gate.svg)](https://pypi.org/project/soi-improvement-gate/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
 **In simulation, valid accept gates limited noise but missed most small gains.**
 
 accept_gate is a Python tool: given an agent's and a candidate's scores on the same tasks, it returns keep or do not keep, the gain, a one-sided p-value from a task-level paired test judged against an alpha divided by the number of candidates compared, and warnings. Use it as a self-improving loop's keep decision. Tested only in simulation.
+
+In its case study, and in the docstring below, this tool is called `accept_gate`. Import it as `improvement_gate`.
 
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
 Agent systems case study (2026-12-15): [overview](https://insight.agenticstandardmodel.ai/agents/2026-12-15/case/) · [paper](https://insight.agenticstandardmodel.ai/agents/2026-12-15/paper/) ·
@@ -16,7 +18,7 @@ Agent systems case study (2026-12-15): [overview](https://insight.agenticstandar
 ## Install
 
 ```bash
-pip install soi-accept-gate
+pip install soi-improvement-gate
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import accept_gate
+import improvement_gate
 ```
 
 ```bash
-accept-gate --help          # or: python -m accept_gate --help
+improvement-gate --help          # or: python -m improvement_gate --help
 ```
 
 | Function |
@@ -43,6 +45,10 @@ accept-gate --help          # or: python -m accept_gate --help
 | `wilson(k, n, z=1.959964)` |
 | `gate(inc, cand, k=1, alpha=ALPHA, test="t", n_flips=10000, seed=0)` |
 | `read_csv(path)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](docs/examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -112,7 +118,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/accept-gate/](https://the-science-of-insight.github.io/accept-gate/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/improvement-gate/](https://the-science-of-insight.github.io/improvement-gate/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 

@@ -1,7 +1,7 @@
 """Benchmark case for accept_gate: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import accept_gate as tool
+import improvement_gate as tool
 
 SIZES = {"small": 200, "large": 5000}
 

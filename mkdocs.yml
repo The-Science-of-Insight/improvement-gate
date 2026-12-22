@@ -1,8 +1,8 @@
-site_name: accept-gate
+site_name: improvement-gate
 site_description: "In simulation, valid accept gates limited noise but missed most small gains"
-site_url: https://the-science-of-insight.github.io/accept-gate/
-repo_url: https://github.com/The-Science-of-Insight/accept-gate
-repo_name: The-Science-of-Insight/accept-gate
+site_url: https://the-science-of-insight.github.io/improvement-gate/
+repo_url: https://github.com/The-Science-of-Insight/improvement-gate
+repo_name: The-Science-of-Insight/improvement-gate
 theme:
   name: material
   features: [content.code.copy]
